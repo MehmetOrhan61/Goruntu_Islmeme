@@ -54,5 +54,5 @@
 | `22` | **[22-Gercek-Zamanli-Yol-Guvenligi-Analizi](https://github.com/KULLANICI/REPO/blob/main/22-Gercek-Zamanli-Yol-Guvenligi-Analizi/main.py)** | YOLOv8 ve ByteTrack ile araç takibi, şerit yoğunluğu ve JSON raporu |
 
 </details>
-```[cite: 13]
+
 
