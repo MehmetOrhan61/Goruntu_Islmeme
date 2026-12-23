@@ -1,1 +1,1 @@
-# Goruntu_Islmeme
+# Goruntu_Isleme
